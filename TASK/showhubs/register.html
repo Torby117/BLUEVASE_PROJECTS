@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="login.css">
+    <title>Register – SHOWHUBS</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h2>SHOWHUBS</h2>
+        </div>
+        <div class="block">
+            <ul class="navigation">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="log">
+        <div class="container">
+            <div class="inner">
+                <form id="registerForm">
+                    <div class="in">
+                        <h2>SIGN UP</h2>
+
+                        <label for="regUser">Username</label>
+                        <input type="text" id="regUser" name="username" required>
+                        <span class="error" id="regUserError"></span>
+
+                        <label for="regEmail">Email</label>
+                        <input type="email" id="regEmail" name="email" required>
+                        <span class="error" id="regEmailError"></span>
+
+                        <label for="regPass">Password</label>
+                        <input type="password" id="regPass" name="password" required minlength="6">
+                        <span class="error" id="regPassError"></span>
+
+                        <label for="regConfirm">Confirm Password</label>
+                        <input type="password" id="regConfirm" name="confirm" required>
+                        <span class="error" id="regConfirmError"></span>
+
+                        <button type="submit" id="sub">Create Account</button>
+                        <br>
+                    </div>
+                </form>
+                <span>Already have an account?</span> <a id="an" href="login.html"> Login</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="register.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+/* Greeting block sitting above hdr content */
+.greet-wrapper {
+    margin-top: 5rem;
+    text-align: center;
+    padding: 0 20px;
+    animation: fadeSlideIn 0.8s ease both;
+}
+
+.greet-text {
+    font-size: 3rem;
+    color: white;
+    letter-spacing: 2px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/* Red glow on the name */
+.greet-text::first-line {
+    color: white;
+}
+
+.greet-sub {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 1rem;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+/* Fade + slide up animation for the greeting */
+@keyframes fadeSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Give hdr some breathing room below greeting */
+.hdr {
+    margin-top: 3rem !important;
+}

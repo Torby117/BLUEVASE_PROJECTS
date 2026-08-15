@@ -1,0 +1,333 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(45deg, #0f4dde 0%, #6c88b4 50%, #081e52 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    color: #f8fafc;
+}
+
+ #cnt, .temperature, #sum, #guide, #move {
+    background: rgba(20, 19, 19, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    padding: 36px 30px;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    position: relative;
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-top: -8px;
+    margin-bottom: 20px;
+}
+
+/* Back Link */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #818cf8;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 20px;
+    transition: all 0.2s ease;
+    width: 100%;
+    justify-content: flex-start;
+}
+
+.back-link:hover {
+    color: #a5b4fc;
+    transform: translateX(-4px);
+}
+
+/* Form Groups & Inputs */
+.form-group {
+    margin-bottom: 16px;
+    width: 100%;
+    text-align: left;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #cbd5e1;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-size: 16px;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #6366f1;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+    background: rgba(15, 23, 42, 0.85);
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+.checkbox-group,
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 18px 0;
+    text-align: left;
+    background: rgba(15, 23, 42, 0.4);
+    padding: 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.checkbox-group label,
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #e2e8f0;
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #6366f1;
+    cursor: pointer;
+}
+
+
+button,
+#btn button,
+#conv,
+#generateBtn,
+#submit,
+#myguess,
+#roll,
+#mylogin {
+    width: 100%;
+    padding: 14px 20px;
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    animation: none;
+}
+
+button:hover,
+#btn button:hover,
+#conv:hover,
+#generateBtn:hover,
+#submit:hover,
+#myguess:hover,
+#roll:hover,
+#mylogin:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.45);
+    background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Button Group (Counter, Slots, etc.) */
+#btn {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#btn button {
+    width: auto;
+    flex: 1;
+    margin-top: 0;
+}
+
+
+/* Counter Display */
+#counter {
+    font-size: 72px;
+    font-weight: 800;
+    color: #818cf8;
+    text-align: center;
+    margin: 20px 0;
+    text-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+}
+
+/* Slots / Random Counter Display */
+.slots {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.slots span, #guide span {
+    background: rgba(15, 23, 42, 0.8);
+    border: 2px solid #6366f1;
+    border-radius: 18px;
+    width: 72px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.25);
+}
+
+/* Results Display Box */
+.result-box, h2#result {
+    margin-top: 20px;
+    padding: 16px 20px;
+    background: rgba(15, 23, 42, 0.75);
+    border-radius: 14px;
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    text-align: center;
+    width: 100%;
+    word-break: break-all;
+    color: #38bdf8;
+    font-weight: 600;
+    font-size: 18px;
+    position: static;
+}
+
+#passwordResult, #total {
+    color: #38bdf8;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Dice Roller Images */
+#display {
+    color: #cbd5e1;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#images img {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    object-fit: cover;
+}
+
+
+
+
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .task-card, #cnt, .temperature, #sum, #guide, #move {
+        padding: 24px 18px;
+        border-radius: 20px;
+    }
+    
+    #counter {
+        font-size: 56px;
+    }
+
+    .slots span, #guide span {
+        width: 60px;
+        height: 60px;
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 360px) {
+    .task-card, #cnt, .temperature, #sum, #guide, #move {
+        padding: 20px 12px;
+        border-radius: 16px;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    #counter {
+        font-size: 46px;
+        margin: 14px 0;
+    }
+
+    .slots span, #guide span {
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+    }
+
+    #btn {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    #btn button {
+        width: 100%;
+    }
+}
+
