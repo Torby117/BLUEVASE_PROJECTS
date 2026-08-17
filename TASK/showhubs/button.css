@@ -1,0 +1,285 @@
+/* --- Global & Layout Layout Setup --- */
+body {
+  background-color: #121620;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.button-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  width: 90%;
+  max-width: 1000px;
+  padding: 20px;
+  justify-items: center;
+  align-items: center;
+}
+
+.card {
+  background: #1a202c;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid #2d3748;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.card h3 {
+  color: #a0aec0;
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* --- Base Reset for all 3D Buttons --- */
+.btn-3d {
+  position: relative;
+  background: transparent;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  outline-offset: 4px;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =======================================================
+   BUTTON 1: THE RETRO ARCADE
+   ======================================================= */
+.btn-arcade {
+  background: #990000; /* Deep base color acting as the shadow */
+  border-radius: 50%;
+  width: 90px;
+  height: 90px;
+  box-shadow: 0 8px 0 #660000, 0 15px 20px rgba(0,0,0,0.5);
+  transition: box-shadow 0.1s ease;
+}
+
+.btn-arcade-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #ff3333, #cc0000);
+  color: white;
+  font-weight: 900;
+  font-size: 1.1rem;
+  border: 2px solid #ff6666;
+  box-sizing: border-box;
+  transform: translateY(-8px); /* Creates structural height float */
+  transition: transform 0.1s ease;
+}
+
+.btn-arcade:active {
+  box-shadow: 0 2px 0 #660000, 0 5px 10px rgba(0,0,0,0.5);
+}
+
+.btn-arcade:active .btn-arcade-top {
+  transform: translateY(-2px); /* Moves down close to the base */
+}
+
+
+/* =======================================================
+   BUTTON 2: THE SIDEWAYS TEXT (Vertical 3D Slab)
+   ======================================================= */
+.btn-sideways {
+  background: #234e52; /* Deep teal base */
+  border-radius: 12px;
+  box-shadow: 8px 8px 0 #1a365d; /* Side cast shadow */
+}
+
+.btn-sideways-top {
+  display: block;
+  /* Key properties making text go sideways */
+  writing-mode: vertical-lr; 
+  transform: rotate(180deg) translate(4px, 4px); 
+  
+  padding: 24px 16px;
+  background: linear-gradient(135deg, #319795, #2b6cb0);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 2px;
+  border-radius: 12px;
+  border: 1px solid #4fd1c5;
+  transition: transform 0.1s ease;
+}
+
+.btn-sideways:active .btn-sideways-top {
+  /* Compresses the translation to match the depth plane */
+  transform: rotate(180deg) translate(0px, 0px); 
+}
+
+
+/* =======================================================
+   BUTTON 3: THE CYBER GLOW
+   ======================================================= */
+.btn-cyber {
+  background: #0f172a;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.2);
+}
+
+.btn-cyber-top {
+  display: block;
+  padding: 14px 32px;
+  border-radius: 8px;
+  background: #1e293b;
+  color: #00f2fe;
+  font-weight: 700;
+  border: 2px solid #00f2fe;
+  box-shadow: 0 6px 0 #00b8d4, inset 0 0 8px rgba(0, 242, 254, 0.3);
+  transform: translateY(-6px);
+  transition: all 0.1s ease;
+  letter-spacing: 1px;
+}
+
+.btn-cyber:hover .btn-cyber-top {
+  box-shadow: 0 6px 15px rgba(0, 242, 254, 0.6), inset 0 0 12px rgba(0, 242, 254, 0.5);
+  color: #fff;
+}
+
+.btn-cyber:active .btn-cyber-top {
+  transform: translateY(0px);
+  box-shadow: 0 0px 0 #00b8d4, inset 0 0 8px rgba(0, 242, 254, 0.3);
+}
+
+
+/* =======================================================
+   BUTTON 4: GLOSSY JELLY
+   ======================================================= */
+.btn-jelly {
+  background: #2f855a;
+  border-radius: 30px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.btn-jelly-top {
+  display: block;
+  padding: 16px 36px;
+  border-radius: 30px;
+  background: linear-gradient(to bottom, #48bb78 0%, #38a169 50%, #2f855a 100%);
+  color: white;
+  font-weight: 700;
+  /* Top light highlight and inner bottom shadow for a glass look */
+  box-shadow: 
+    inset 0 4px 4px rgba(255,255,255,0.6), 
+    inset 0 -4px 6px rgba(0,0,0,0.4),
+    0 6px 0 #22543d;
+  transform: translateY(-6px);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn-jelly:active .btn-jelly-top {
+  transform: translateY(-1px);
+  box-shadow: 
+    inset 0 2px 2px rgba(255,255,255,0.4), 
+    inset 0 -2px 4px rgba(0,0,0,0.4),
+    0 1px 0 #22543d;
+}
+
+/* Container to center and give space for the shadow depth */
+.button-container {
+  padding: 50px;
+  background-color: #1a1d24;
+  display: flex;
+  justify-content: center;
+}
+
+/* Base button wrapper resetting browser styles */
+.physical-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  outline-offset: 4px;
+  /* Smooth release transition */
+  transition: filter 250ms; 
+  user-select: none;
+}
+
+/* 1. The floor shadow cast underneath the physical button block */
+.btn-shadow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.5);
+  /* Shifts shadow down to anchor it to the floor */
+  transform: translateY(12px); 
+  filter: blur(4px);
+  transition: transform 34ms cubic-bezier(.3, .7, .4, 1);
+}
+
+/* 2. The physical 3D height / thickness walls of the button */
+.btn-edge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  /* The gradient coloring gives the edge its dimensional look */
+  background: linear-gradient(
+    to left,
+    #7a1616 0%,
+    #a81e1e 8%,
+    #a81e1e 92%,
+    #540f0f 100%
+  );
+}
+
+/* 3. The top striking face of the button */
+.btn-front {
+  display: block;
+  position: relative;
+  padding: 16px 42px;
+  border-radius: 12px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: white;
+  background: #ff3333;
+  border: 1px solid #ff6666;
+  letter-spacing: 1px;
+  /* Pulls the face UP, expanding the visible 3D thickness (edge) underneath */
+  transform: translateY(-10px); 
+  transition: transform 34ms cubic-bezier(.3, .7, .4, 1);
+}
+
+/* --- Hover and Active States --- */
+.physical-btn:hover .btn-front {
+  background: #ff4747;
+  /* Slight push down on hover */
+  transform: translateY(-12px); 
+}
+
+/* The actual physical press mechanism */
+.physical-btn:active .btn-front {
+  /* Compresses the face down completely flush against the floor */
+  transform: translateY(0px); 
+}
+
+.physical-btn:active .btn-shadow {
+  /* Compresses floor shadow tightly under the button */
+  transform: translateY(2px); 
+  filter: blur(2px);
+}

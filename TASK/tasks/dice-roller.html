@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="task.css">
+    <title>Dice Roller</title>
+</head>
+<body>
+    <div class="task-card">
+        <a href="../tasks.html" class="back-link">← Back to Task Manager</a>
+        <form action="">
+            <h1>DICE ROLLER PROGRAM</h1>
+            <div class="form-group">
+                <label for="call"># of dice:</label>
+                <input type="number" name="num" id="call" value="1" min="1" max="10">
+            </div>
+            <button id="roll">ROLL ME</button>
+            <div class="result-box">
+                <h3 id="display">Values will appear here</h3>
+            </div>
+            <div id="images"></div>
+        </form> 
+    </div>
+    <script src="dice_roll.js"></script>
+</body>
+</html>

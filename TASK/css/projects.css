@@ -1,0 +1,74 @@
+/* Sub Navigation Filter Bar for Projects */
+#sub_nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background: #0f172a;
+    color: #ffffff;
+    height: 50px;
+    padding: 0 30px;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    z-index: 850;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1), width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* PC Screen Sizes (min-width: 769px): Sub-nav pushed permanently */
+@media (min-width: 769px) {
+    #sub_nav {
+        margin-left: 240px;
+        width: calc(100% - 240px);
+    }
+}
+
+/* Mobile Screen Sizes (max-width: 768px): Sub-nav pushes on toggle */
+@media (max-width: 768px) {
+    #sub_nav {
+        margin-left: 0;
+        width: 100%;
+        padding: 0 16px;
+        justify-content: center;
+    }
+
+    body.sidebar-open #sub_nav {
+        margin-left: 240px;
+        width: calc(100% - 240px);
+    }
+}
+
+.dropdown {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dropdown label {
+    font-size: 14px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+#category_select {
+    padding: 6px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background-color: #1e293b;
+    color: #f8fafc;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+#category_select:hover, #category_select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+body #hero_content {
+    padding-top: 120px;
+    background: #0f172a;
+}

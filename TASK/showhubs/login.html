@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="login.css">
+    <title>Login</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h2>SHOWHUBS</h2>
+        </div>
+        <div class="block">
+            <ul class="navigation">
+                <li><a href="#">Home</a></li>
+                <li><a href="register.html">SignUp</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="log">
+        <div class="container">
+            <div class="inner">
+                <form id="loginForm">
+                    <div class="in">
+                        <h2>LOGIN</h2>
+                        <label for="user">Username</label>
+                        <input type="text" name="user" id="user" required>
+                        <span class="error" id="userError"></span>
+
+                        <label for="pass">Password</label>
+                        <input type="password" name="password" id="pass" required>
+                        <span class="error" id="passError"></span>
+                        <button type="submit" id="sub">Login</button>
+                        <br>
+                    </div>
+                </form>
+                <span>Not registered ?</span> <a id="an" href="register.html"> SignUp</a>
+            </div>
+        </div>
+    </section>
+    <script src="log.js"></script>
+</body>
+</html>

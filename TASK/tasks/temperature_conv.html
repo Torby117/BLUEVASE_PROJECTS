@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="task.css">
+    <title>Temperature Converter</title>
+</head>
+<body>
+    <div class="task-card temperature">
+        <a href="../tasks.html" class="back-link">← Back to Task Manager</a>
+        <form action="">
+            <h1>Temperature Conversion</h1>
+            <div class="form-group">
+                <input type="number" id="display" placeholder="Enter temperature">
+            </div>
+            
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="hi" id="fahrenheit">
+                    Celsius ➡️ Fahrenheit
+                </label>
+                <label>
+                    <input type="radio" name="hi" id="celsius">
+                    Fahrenheit ➡️ Celsius
+                </label>
+            </div>
+
+            <button id="conv">Convert</button>
+
+            <div class="result-box">
+                <h2 id="result">Select a unit to convert</h2>
+            </div>
+        </form>
+    </div>
+    <script src="temp.js"></script>
+</body>
+</html>
