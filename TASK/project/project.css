@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /*This is a universal selector, it acts as a default setting for the webpage*/
 * {
     margin: 0;
@@ -460,3 +461,467 @@ footer {
     }
 }
 
+=======
+/*This is a universal selector, it acts as a default setting for the webpage*/
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+/* Affects the entire body of the webpage */
+body {
+    overflow-x: hidden;
+
+    
+
+}
+
+/* This controls the navbar block */
+nav {
+display: flex;
+ justify-content: space-between;
+   align-items: center;
+  background-color: rgb(240, 237, 237);
+ height: 70px;
+ position: fixed;
+ width: 100%;
+ z-index: 100;
+
+}
+
+/* This controls the text in the navbar block */
+.icon1 img{
+   width: 300px;
+   height: 130px;
+
+
+}
+
+/* This controls the text home, contacts, services in the navbar block */
+.menu {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding-right: 30px;
+
+}
+
+/* This controls how the text home, contacts, services in the navbar looks */
+.menu a {
+    text-decoration: none;
+    font-size: large;
+    padding-right: 20px;
+    color: rgb(25, 42, 56);
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.menu a.active {
+   text-decoration: underline orange;
+ 
+}
+
+.menu a:hover {
+    text-decoration: underline orange;
+   
+}
+
+
+.content{
+     background: #ef9d1a;
+     height: 800px;
+     flex-wrap: wrap;
+ 
+}
+.text{
+    padding-top: 280px;
+    padding-left: 80px;
+}
+.text h2{
+    font-weight: bolder;
+    color: #ffffff;
+    font-size: 70px;
+    
+    
+}
+.text p{
+    font-weight: bolder;
+    color: rgb(22, 21, 34);
+    font-size: 30px; 
+
+}
+.btn{
+    font-weight: bolder;
+    background-color: rgb(22, 20, 36);
+    padding: 20px;
+    width: 200px;
+    color: aliceblue;
+    border-radius: 35px;
+    margin-top: 190px;
+    margin-left: 20px;
+    
+}
+.image-block{
+    position: absolute;
+    right: 20px;
+    top: 100px;
+    z-index: 1;
+}
+.image{
+    background-color: aqua;
+    background-color: transparent;
+    overflow: hidden;
+    scale: 0.7;
+    z-index: 50;
+    border-radius: 100%;
+   animation-name: spin;
+   animation-delay: 1s;
+   animation-iteration-count: infinite;
+   animation-duration: 30s;
+   animation-timing-function: ease-in-out;
+   
+ 
+}
+@keyframes spin {
+    0%{ transform: rotate(90deg);
+       
+
+    }
+    
+    100%{
+         transform: rotate(360deg);
+    }
+}
+
+.foodmenu{
+   margin-top: 10px;
+    background-color:  #0F172B;
+    flex-wrap: wrap;
+   
+}
+.food-img {
+  display: flex;
+  gap: 17px; 
+  align-items: center;
+}
+
+
+.menu-img {
+  width: 250px;
+  height: 150px;
+  border-radius: 4px;
+}
+.food-text{
+    font-family: 'Dancing Script', cursive;
+}
+
+.food {
+  font-size: 18px;
+  color: #0F172B;
+  font-weight: 700;
+   color: #ffffff;
+}
+
+.price {
+  color: #ffa600; 
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.header{
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    color: rgb(255, 187, 0);
+    font-weight: bolder;
+    font-size: 80px;
+    
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  padding: 40px;
+  padding-left: 5rem;
+  
+
+}
+.reservation {
+    background-color: #ffa407;
+    color: #ffffff;
+    padding: 5px;
+    padding-top: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.reservation h4 {
+    color: #113c6a;
+    font-family: 'Dancing Script', cursive;
+    font-size: 80px;
+    text-align: center;
+}
+
+.reservation h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+   text-align: center;
+}
+
+.reservation-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 15px;
+}
+
+.reservation-form input{
+    padding: 15px;
+    font-size: 0.95rem;
+    color: #333;
+     border-radius: 10px;
+     border-color: 1px solid white;
+   
+    
+}
+.reservation-form button {
+    grid-column: span 2;
+    padding: 16px;
+    background: #0d1b2a;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+    border-radius: 35px;
+}
+
+.op{
+    border-radius: 15px;
+}
+.reservation-form button:hover {
+    background: #2c3c62;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+   
+}
+
+footer {
+    background-color:#0d1b2a;
+   height: 100%;
+   padding: 10px;
+   flex-wrap: wrap;
+   margin-top: 10px;
+}
+.col h3 {
+    color: #f5a623;
+    font-size: 25px;
+    font-family: 'Dancing Script', cursive;
+}
+    
+
+.col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.col ul li {
+    margin-bottom: 10px;
+    padding-right: 20px;
+}
+
+.col ul li a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 0.95rem;
+    
+}
+
+.col ul li a:hover {
+    color: #f5a623;
+ 
+}
+.col p {
+    color: #bbb;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+.col input {
+    padding: 12px;
+    color: #666;
+    width: 60%;
+    box-sizing: border-box;
+}
+
+.col button {
+    padding: 14px;
+    background: #f5a623;
+    color: #fff;
+    border: none;
+     width: 35%;
+     box-sizing: border-box;
+
+
+}
+
+.col button:hover {
+    background: #e09510;
+}
+.footer-grid {
+    display: grid;
+  grid-template-columns: (3,1fr);
+
+}
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #2a3a4a;
+    padding: 20px ;
+    font-size: 0.85rem;
+    align-items: center;
+    color: #888;
+}
+.footer-bottom-links {
+    display: flex;
+    gap: 24px;
+}
+.footer-bottom-links a {
+    color: #aaa;
+    text-decoration: none;
+    border-left: 1px solid #444;
+    padding-left: 24px;
+}
+.footer-bottom-links a:hover {
+    color: #f5a623;
+
+}
+
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+ margin-top: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+
+}
+
+.card {
+  background: #e9e3e3;
+  border-radius: 8px;
+  padding: 40px 30px;
+  width: 220px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+}
+
+.card .icon {
+  width: 45px;
+  height: 45px;
+  margin-bottom: 20px;
+  color: #F6A623;
+  fill: #F6A623;
+}
+
+.card h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #131A2B;
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #7A7E86;
+}
+
+@media (max-width: 360px) {
+    .icon1 img {
+        width: 180px;
+        height: auto;
+    }
+
+    .menu {
+        padding-right: 10px;
+        gap: 5px;
+    }
+
+    .menu a {
+        font-size: 14px;
+        padding-right: 8px;
+    }
+
+    .text {
+        padding-top: 100px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .text h2 {
+        font-size: 36px;
+    }
+
+    .text p {
+        font-size: 18px;
+    }
+
+    .btn {
+        margin-top: 40px;
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .image-block {
+        position: relative;
+        right: 0;
+        top: 0;
+        text-align: center;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        padding: 20px 10px;
+    }
+
+    .reservation-form {
+        grid-template-columns: 1fr;
+    }
+
+    .reservation-form button {
+        grid-column: span 1;
+    }
+
+    .reservation h4 {
+        font-size: 40px;
+    }
+
+    .reservation h2 {
+        font-size: 1.8rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .food-img {
+        flex-direction: column;
+    }
+}
+
+>>>>>>> fd1b7801fb06605736548e6b0b69b4c32ad8df1f
